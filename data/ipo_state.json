@@ -11,7 +11,8 @@
   "up:1401430-119311",
   "up:1407089-119692",
   "up:1407588-119709",
-  "up:1407642-119728"
+  "up:1407642-119728",
+  "up:1409384-119879"
  ],
  "outcome_done": [
   "1212697-115511",
@@ -113,7 +114,7 @@
   },
   "1401430-119311": {
    "company": "Football Manager SPAC Inc.",
-   "date": "2026-11-20",
+   "date": "2026-12-04",
    "exchange": "NASDAQ Global",
    "key": "1401430-119311",
    "kind": "upcoming",
@@ -154,6 +155,17 @@
    "shares": "825,000,000",
    "source": "nasdaq",
    "symbol": "ANT"
+  },
+  "1409384-119879": {
+   "company": "Research Alliance Corp V",
+   "date": "2026-12-02",
+   "exchange": "NASDAQ Capital",
+   "key": "1409384-119879",
+   "kind": "upcoming",
+   "price_text": "10.00",
+   "shares": "6,200,000",
+   "source": "nasdaq",
+   "symbol": "RACV"
   }
  }
 }
