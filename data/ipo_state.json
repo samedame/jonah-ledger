@@ -11,6 +11,7 @@
   "pr:0001493152-26-055569:form424b4.htm",
   "pr:0001493152-26-055572:form424b4.htm",
   "pr:0001493152-26-057152:form424b4.htm",
+  "pr:0001493152-26-057514:form424b4.htm",
   "pr:0001683168-26-009591:auddia_424b4.htm",
   "pr:0001829126-26-013539:nexalintech_424b4.htm",
   "pr:1212697-115511",
@@ -41,6 +42,7 @@
   "0001493152-26-055569:form424b4.htm",
   "0001493152-26-055572:form424b4.htm",
   "0001493152-26-057152:form424b4.htm",
+  "0001493152-26-057514:form424b4.htm",
   "0001683168-26-009591:auddia_424b4.htm",
   "0001829126-26-013539:nexalintech_424b4.htm",
   "1212697-115511",
@@ -172,6 +174,17 @@
    "shares": "",
    "source": "edgar-424B4",
    "symbol": "LIS"
+  },
+  "0001493152-26-057514:form424b4.htm": {
+   "company": "TryHard Holdings Ltd",
+   "date": "2026-12-18",
+   "exchange": "",
+   "key": "0001493152-26-057514:form424b4.htm",
+   "kind": "priced",
+   "price_text": "",
+   "shares": "",
+   "source": "edgar-424B4",
+   "symbol": "THH"
   },
   "0001683168-26-009591:auddia_424b4.htm": {
    "company": "AUDDIA INC.",
