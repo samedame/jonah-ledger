@@ -2,11 +2,13 @@
  "alerted": [
   "pr:0001104659-26-134497:tmb-20261130x424b4.htm",
   "pr:0001104659-26-137940:tm2627415-22_424b3.htm",
+  "pr:0001104659-26-139253:tm2629554-9_424b4.htm",
   "pr:0001185185-26-005817:govx424b4120726.htm",
   "pr:0001193125-26-492185:dec_2026_secondary_424b4.htm",
   "pr:0001193125-26-492198:d170170d424b4.htm",
   "pr:0001213900-26-127410:ea0314639-424b4_akanda.htm",
   "pr:0001213900-26-127856:ea0314890-424b4_purple.htm",
+  "pr:0001213900-26-131176:ea0294724-07.htm",
   "pr:0001437749-26-038931:guer20261203_424b4.htm",
   "pr:0001493152-26-055569:form424b4.htm",
   "pr:0001493152-26-055572:form424b4.htm",
@@ -33,6 +35,7 @@
  "outcome_done": [
   "0001104659-26-134497:tmb-20261130x424b4.htm",
   "0001104659-26-137940:tm2627415-22_424b3.htm",
+  "0001104659-26-139253:tm2629554-9_424b4.htm",
   "0001185185-26-005817:govx424b4120726.htm",
   "0001193125-26-492185:dec_2026_secondary_424b4.htm",
   "0001193125-26-492198:d170170d424b4.htm",
@@ -75,6 +78,17 @@
    "shares": "",
    "source": "edgar-424B4",
    "symbol": "KACQ"
+  },
+  "0001104659-26-139253:tm2629554-9_424b4.htm": {
+   "company": "Fairmount Biotech Opportunities Corp.",
+   "date": "2026-12-21",
+   "exchange": "",
+   "key": "0001104659-26-139253:tm2629554-9_424b4.htm",
+   "kind": "priced",
+   "price_text": "",
+   "shares": "",
+   "source": "edgar-424B4",
+   "symbol": "FFM"
   },
   "0001185185-26-005817:govx424b4120726.htm": {
    "company": "GeoVax Labs, Inc.",
@@ -130,6 +144,17 @@
    "shares": "",
    "source": "edgar-424B4",
    "symbol": "PPBT"
+  },
+  "0001213900-26-131176:ea0294724-07.htm": {
+   "company": "Laris Growth Acquisition Corp.",
+   "date": "2026-12-21",
+   "exchange": "",
+   "key": "0001213900-26-131176:ea0294724-07.htm",
+   "kind": "priced",
+   "price_text": "",
+   "shares": "",
+   "source": "edgar-424B4",
+   "symbol": ""
   },
   "0001437749-26-038931:guer20261203_424b4.htm": {
    "company": "Guerrilla RF, Inc.",
