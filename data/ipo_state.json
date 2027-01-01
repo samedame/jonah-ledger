@@ -6,6 +6,7 @@
   "pr:0001185185-26-005817:govx424b4120726.htm",
   "pr:0001193125-26-492185:dec_2026_secondary_424b4.htm",
   "pr:0001193125-26-492198:d170170d424b4.htm",
+  "pr:0001193125-26-515375:d184620d424b4.htm",
   "pr:0001213900-26-127410:ea0314639-424b4_akanda.htm",
   "pr:0001213900-26-127856:ea0314890-424b4_purple.htm",
   "pr:0001213900-26-131176:ea0294724-07.htm",
@@ -16,6 +17,7 @@
   "pr:0001493152-26-057152:form424b4.htm",
   "pr:0001493152-26-057514:form424b4.htm",
   "pr:0001683168-26-009591:auddia_424b4.htm",
+  "pr:0001683168-26-009849:citylife_424b4.htm",
   "pr:0001829126-26-013539:nexalintech_424b4.htm",
   "pr:1212697-115511",
   "pr:1235548-119602",
@@ -40,6 +42,7 @@
   "0001185185-26-005817:govx424b4120726.htm",
   "0001193125-26-492185:dec_2026_secondary_424b4.htm",
   "0001193125-26-492198:d170170d424b4.htm",
+  "0001193125-26-515375:d184620d424b4.htm",
   "0001213900-26-127410:ea0314639-424b4_akanda.htm",
   "0001213900-26-127856:ea0314890-424b4_purple.htm",
   "0001437749-26-038931:guer20261203_424b4.htm",
@@ -123,6 +126,17 @@
    "shares": "",
    "source": "edgar-424B4",
    "symbol": "MWH"
+  },
+  "0001193125-26-515375:d184620d424b4.htm": {
+   "company": "ContextLogic Holdings Inc.",
+   "date": "2026-12-30",
+   "exchange": "",
+   "key": "0001193125-26-515375:d184620d424b4.htm",
+   "kind": "priced",
+   "price_text": "",
+   "shares": "",
+   "source": "edgar-424B4",
+   "symbol": "LOGC"
   },
   "0001213900-26-127410:ea0314639-424b4_akanda.htm": {
    "company": "AKANDA CORP.",
@@ -233,6 +247,17 @@
    "shares": "",
    "source": "edgar-424B4",
    "symbol": "AUUD"
+  },
+  "0001683168-26-009849:citylife_424b4.htm": {
+   "company": "CITYLIFE CREATOR Ltd",
+   "date": "2026-12-31",
+   "exchange": "",
+   "key": "0001683168-26-009849:citylife_424b4.htm",
+   "kind": "priced",
+   "price_text": "",
+   "shares": "",
+   "source": "edgar-424B4",
+   "symbol": ""
   },
   "0001829126-26-013539:nexalintech_424b4.htm": {
    "company": "Nexalin Technology, Inc.",
